@@ -1,0 +1,30 @@
+# Maven build files
+target/
+
+# Runtime data and database
+data/*
+!data/.gitkeep
+*.db
+*.db-shm
+*.db-wal
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs and backups
+*.log
+*.bak
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

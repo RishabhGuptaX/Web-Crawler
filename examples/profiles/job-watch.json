@@ -1,0 +1,6 @@
+{
+  "id": "job-watch",
+  "label": "Job opening watch",
+  "description": "Monitor permitted public careers pages and extract role, company, location, deadline and application links.",
+  "modules": ["monitor", "extract"]
+}

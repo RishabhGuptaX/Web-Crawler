@@ -1,0 +1,11 @@
+{
+  "name": "Product catalog",
+  "description": "Example recipe for publicly visible product pages. Adjust selectors for the target website.",
+  "fields": [
+    { "name": "product_name", "selector": "h1, [itemprop=name]", "attribute": "text", "multiple": false, "required": true },
+    { "name": "price", "selector": "[itemprop=price], .price, [data-price]", "attribute": "content", "multiple": false, "required": false },
+    { "name": "currency", "selector": "[itemprop=priceCurrency]", "attribute": "content", "multiple": false, "required": false },
+    { "name": "availability", "selector": "[itemprop=availability], .availability", "attribute": "text", "multiple": false, "required": false },
+    { "name": "sku", "selector": "[itemprop=sku]", "attribute": "content", "multiple": false, "required": false }
+  ]
+}

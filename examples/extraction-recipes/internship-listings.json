@@ -1,0 +1,12 @@
+{
+  "name": "Internship listings",
+  "description": "Example selector recipe for public career pages. Update selectors to match the target website DOM.",
+  "fields": [
+    { "name": "job_title", "selector": "h1, h2.job-title, .job-title", "attribute": "text", "multiple": false, "required": true },
+    { "name": "company", "selector": ".company-name, [itemprop=hiringOrganization]", "attribute": "text", "multiple": false, "required": false },
+    { "name": "location", "selector": ".location, [itemprop=jobLocation]", "attribute": "text", "multiple": false, "required": false },
+    { "name": "deadline", "selector": "time[datetime]", "attribute": "datetime", "multiple": false, "required": false },
+    { "name": "apply_url", "selector": "a.apply[href], a[href*=apply]", "attribute": "href", "multiple": false, "required": false },
+    { "name": "description", "selector": ".job-description, main article", "attribute": "text", "multiple": false, "required": false }
+  ]
+}

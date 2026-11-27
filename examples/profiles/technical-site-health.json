@@ -1,0 +1,6 @@
+{
+  "id": "site-health",
+  "label": "Technical site health",
+  "description": "Crawl an authorized website, compare content snapshots and audit common metadata and broken internal links.",
+  "modules": ["monitor", "audit"]
+}
